@@ -25,7 +25,7 @@ Source100: geoclue-providers-hybris.inc
 %make_build
 
 %install
-%make_install
+make install INSTALL_ROOT=%{buildroot}
 
 %files
 %defattr(04755,root,root,-)
